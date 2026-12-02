@@ -1,0 +1,218 @@
+:root {
+    --peter-river: #3498db;
+    --belize-hole: #2980b9;
+    --amethyst: #9b59b6;
+    --wisteria: #8e44ad;
+    --midnight-blue: #2c3e50;
+    --alizarin: #e74c3c;
+    --pomegranate: #c0392b;
+    --clouds: #ecf0f1;
+    --silver: #bdc3c7;
+    --asbestos: #7f8c8d;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: var(--midnight-blue);
+    background-color: var(--clouds);
+    background-image:
+        linear-gradient(rgba(236, 240, 241, 0.8), rgba(236, 240, 241, 0.8)),
+        url("./assets/estacionamento.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+main {
+    padding-bottom: 40px;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    text-align: center;
+}
+
+h1 {
+    color: var(--midnight-blue);
+}
+
+.vagas {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+
+.coluna {
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+}
+
+ol {
+    text-align: left;
+}
+
+li {
+    margin: 8px 0;
+}
+.menu {
+    display: flex;
+    gap: 20px;
+    padding: 10px 20px;
+    background-color: var(--wisteria);
+}
+
+.menu a {
+    color: var(--clouds);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.menu a.active {
+    text-decoration: underline;
+}
+
+.btn-cadastrar {
+    display: inline-block;
+    background-color: var(--amethyst);
+    color: white;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: background-color 0.2s;
+}
+
+.btn-cadastrar:hover {
+    background-color: var(--wisteria);
+}
+
+/* ESTILO DA PÁGINA DE CADASTRO */
+
+.form-container {
+    max-width: 650px;
+    margin: auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    height: 42px;
+    padding: 0 10px;
+    border: 1px solid var(--silver);
+    border-radius: 8px;
+    background-color: white;
+    color: var(--midnight-blue);
+    font-family: inherit;
+    font-size: 15px;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: var(--peter-river);
+    box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.25);
+}
+
+.btn-enviar {
+    width: 100%;
+    height: 44px;
+    margin-top: 5px;
+    background-color: var(--peter-river);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+.btn-enviar:hover {
+    background-color: var(--belize-hole);
+}
+
+#placa {
+    text-transform: uppercase;
+}
+
+#placa::placeholder {
+    text-transform: none;
+}
+
+.form-container hr {
+    margin: 25px 0;
+    border: none;
+    border-top: 1px solid var(--silver);
+}
+
+.lista-veiculos {
+    list-style: none;
+    padding: 0;
+}
+
+footer {
+background-color: var(--wisteria);
+color: var(--clouds);
+text-align: center;
+padding: 10px;
+width: 100%;
+
+}
+.item-veiculo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    margin-bottom: 10px;
+    background: var(--clouds);
+    border-left: 5px solid var(--amethyst);
+    border-radius: 6px;
+    text-align: left;
+}
+
+.item-veiculo span {
+    font-size: 13px;
+    color: var(--asbestos);
+}
+
+.btn-remover {
+    background-color: var(--alizarin);
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+.btn-remover:hover {
+    background-color: var(--pomegranate);
+}
